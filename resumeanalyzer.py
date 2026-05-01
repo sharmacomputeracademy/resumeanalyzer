@@ -106,7 +106,7 @@ graph = builder.compile()
 # -------------------------
 st.set_page_config(page_title="AI Resume Analyzer", layout="centered")
 
-st.title("📄 AI Resume Analyzer (LangGraph + LLM)")
+st.title("📄 AI Resume Analyzer")
 
 uploaded_file = st.file_uploader(
     "Upload your resume (PDF, DOCX, or TXT)",
